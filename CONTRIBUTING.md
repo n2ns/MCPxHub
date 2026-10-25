@@ -112,4 +112,4 @@ When reporting issues, please include:
 
 ## License
 
-By contributing to MCP x Hub, you agree that your contributions will be licensed under the project's MIT License.
+By contributing to MCP x Hub, you agree that your contributions will be licensed under the project's Apache-2.0 License.

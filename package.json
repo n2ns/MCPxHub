@@ -7,7 +7,7 @@
   "description": "The ultimate MCP middleware connecting Claude Desktop to VS Code, Cursor, Antigravity, Windsurf, and JetBrains IDEs. Unlock standard agentic coding capabilities across all your editors.",
   "main": "dist/src/index.js",
   "type": "module",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/n2ns/MCPxHub.git"
